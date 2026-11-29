@@ -32,7 +32,7 @@
 <!-- About Me Section -->
 <h2>
   <img src="https://media.giphy.com/media/efVGJ89c9pN4b7aH8X/giphy.gif" width="35" /> 
-  ABOUT ME // PLAYER PROFILE 
+  ABOUT ME  
   <img src="https://media.giphy.com/media/xUPGcgkZq8rWbmbZle/giphy.gif" width="35" />
 </h2>
 
