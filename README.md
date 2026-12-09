@@ -39,11 +39,8 @@
 <!-- Original Developer Desk GIF -->
 <img align="right" width="340" src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" alt="Developer Workspace" />
 
-- 🎓 **BCA Student** passionate about software engineering, system architecture, and building real-world apps.
-- 💻 **Full-Stack Quest:** Crafting interactive UIs with **React** and fast, scalable backend APIs using **FastAPI**.
-- 🤖 **AI & Data Science:** Training predictive models and building data pipelines with **Scikit-Learn, Pandas, NumPy, & Docker**.
-- 🧠 **Boss Battles (DSA):** Solving algorithmic problems in **Python, C, and JavaScript** on LeetCode.
-- 🍄 **Power-Up:** *Learning • Building • Improving* — turning coffee and ideas into clean code every day.
+- 🎓 passionate about software engineering, system architecture, and building real-world apps.
+
 
 <br clear="both"/>
 
